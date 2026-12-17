@@ -1,9 +1,8 @@
-
 # AuthForge 
 
 
 >
-> AuthForge is designed to be a reusable authentication and authorization service that can be integrated into multiple backend applications instead of rebuilding authentication for every project.
+> AuthForge goal is to design to be a reusable authentication and authorization service that can be integrated into multiple backend applications instead of rebuilding authentication for every project.
 
 ---
 
@@ -199,34 +198,6 @@ Return New Tokens
 - permissions *(RBAC)*
 - user_roles *(RBAC)*
 - role_permissions *(RBAC)*
-
----
-
-#  Security Decisions
-
-### Why bcrypt?
-
-- Adaptive password hashing
-- Built-in salt
-- Resistant to brute-force attacks
-
-### Why JWT?
-
-- Stateless authentication
-- Fast verification
-- Easy horizontal scaling
-
-### Why Redis?
-
-Used for:
-
-- Sessions
-- Refresh Tokens
-- Email Verification Tokens
-- Password Reset Tokens
-- Rate Limiting
-
-Redis provides automatic expiration (TTL) and extremely fast lookups.
 
 ---
 
